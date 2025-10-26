@@ -1,0 +1,104 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Cabecera */
+header {
+  background: #f0bd16;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #ff6600;
+}
+
+/* Contenido principal */
+main {
+  margin-top: 80px;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.contenedor {
+  width: 80%;
+  background: #fff;
+  border: 2px solid #e5e5e5;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  padding: 30px;
+  filter: brightness(1);
+  transition: all 0.3s ease;
+}
+
+.contenedor:hover {
+  filter: brightness(1.05);
+}
+
+h2 {
+  color: #e53b2c;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+ol {
+  margin-top: 20px;
+  counter-reset: item;
+}
+
+ol li {
+  margin-bottom: 25px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-left: 5px solid #f7e924;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+ol li img {
+  width: 80px;
+  opacity: 0.5;
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  filter: grayscale(30%);
+  transition: opacity 0.3s ease;
+}
+
+ol li:hover img {
+  opacity: 1;
+  filter: grayscale(0);
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 15px;
+  background: #eee;
+  font-size: 0.9em;
+  color: #333;
+}
